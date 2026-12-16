@@ -1,0 +1,7 @@
+# worklessai.agency visar den engelska sidan (/en/)
+https://www.worklessai.agency/*  https://worklessai.agency/:splat  301!
+http://www.worklessai.agency/*   https://worklessai.agency/:splat  301!
+https://worklessai.agency/img/*  /img/:splat  200!
+https://worklessai.agency/en/*   /en/:splat   200!
+https://worklessai.agency/*      /en/:splat   200!
+http://worklessai.agency/*       /en/:splat   200!
