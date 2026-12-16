@@ -5,3 +5,7 @@ https://worklessai.agency/img/*  /img/:splat  200!
 https://worklessai.agency/en/*   /en/:splat   200!
 https://worklessai.agency/*      /en/:splat   200!
 http://worklessai.agency/*       /en/:splat   200!
+
+# den gamla adressen jobbamindre.ai/en skickas vidare till worklessai.agency
+https://jobbamindre.ai/en/*      https://worklessai.agency/:splat  301!
+https://www.jobbamindre.ai/en/*  https://worklessai.agency/:splat  301!
